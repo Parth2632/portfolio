@@ -19,12 +19,12 @@ tech:
     icon: 'lucide:database'
 category: web
 tags: ['AI', 'RAG', 'Meeting Assistant']
-image: /images/projects/project-cover.png
+image: /images/projects/echomind.png
 ---
 
 # EchoMind -- Local AI Video & Meeting Assistant
 
-- Built a fully local, privacy-first meeting assistant that converts video and audio into semantic meeting insights using a RAG pipeline powered by Whisper, LangChain/LangGraph, and Llama 3 (via Ollama).
-- Cut transcription time from 54 minutes to ~2 minutes per 22-minute video by migrating from OpenAI Whisper to faster-whisper (CTranslate2, INT8) with native PyAV audio streaming.
+- Built a fully local, privacy-first meeting assistant that converts video and audio into semantic meeting insights using a RAG pipeline powered by Whisper, LangChain, and Llama 3 (via Ollama).
+- Cut processing of a 22-minute video from 54 minutes to ~2 minutes by moving from OpenAI Whisper `large-v2` to faster-whisper `tiny` (CTranslate2, INT8) with native PyAV audio streaming, trading some transcription accuracy for speed.
 - Designed a semantic RAG layer using HuggingFace embeddings and a ChromaDB vector store with conversational memory for interactive, context-aware Q&A over meeting transcripts.
-- Engineered a custom regex-based temporal "time-slicer" to overcome dense-vector retrieval's weakness on chronological queries, reaching a perfect 10/10 on time-based queries while maintaining 87.5% overall semantic accuracy.
+- Engineered a custom regex-based temporal "time-slicer" to overcome dense-vector retrieval's weakness on chronological queries. Scored 70/80 on a small manual evaluation (8 questions, one recording).

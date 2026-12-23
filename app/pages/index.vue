@@ -11,14 +11,14 @@
 
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Parth Arora - Full Stack Developer',
-  description: 'Portfolio of Parth Arora - Full Stack Developer specializing in Computer Engineering, backend systems, and modern web experiences.',
-  ogTitle: 'Parth Arora - Full Stack Developer',
-  ogDescription: 'Portfolio of Parth Arora - Full Stack Developer specializing in Computer Engineering, backend systems, and modern web experiences.',
+  title: 'Parth Arora - AI Engineer',
+  description: 'Portfolio of Parth Arora - AI Engineer building LLM and RAG applications, backend systems and adaptive learning tools.',
+  ogTitle: 'Parth Arora - AI Engineer',
+  ogDescription: 'Portfolio of Parth Arora - AI Engineer building LLM and RAG applications, backend systems and adaptive learning tools.',
   ogUrl: 'https://partharora.dev',
-  twitterTitle: 'Parth Arora - Full Stack Developer',
-  twitterDescription: 'Portfolio of Parth Arora - Full Stack Developer specializing in Computer Engineering, backend systems, and modern web experiences.',
+  twitterTitle: 'Parth Arora - AI Engineer',
+  twitterDescription: 'Portfolio of Parth Arora - AI Engineer building LLM and RAG applications, backend systems and adaptive learning tools.',
   author: 'Parth Arora',
-  keywords: 'ParthArora, Full Stack Developer, Computer Engineering, CS, Backend, Nuxt, Vue, Python, Web Development',
+  keywords: 'ParthArora, AI Engineer, Computer Engineering, CS, Backend, Nuxt, Vue, Python, Web Development',
 })
 </script>

@@ -79,17 +79,17 @@ export default defineNuxtConfig({
   },
   site: {
     url: 'https://partharora.dev',
-    description: 'Full Stack Developer specializing in Computer Engineering, backend systems, and modern web experiences.',
-    title: 'Parth Arora - Full Stack Developer',
-    name: 'Parth Arora - Full Stack Developer',
+    description: 'AI Engineer building LLM and RAG applications, backend systems and adaptive learning tools.',
+    title: 'Parth Arora - AI Engineer',
+    name: 'Parth Arora - AI Engineer',
   },
   schemaOrg: {
     identity: {
       type: 'Person',
       name: 'Parth Arora',
-      description: 'Full Stack Developer specializing in Computer Engineering, backend systems, and modern web experiences.',
+      description: 'AI Engineer building LLM and RAG applications, backend systems and adaptive learning tools.',
       url: 'https://partharora.dev',
-      jobTitle: 'Full Stack Developer',
+      jobTitle: 'AI Engineer',
       sameAs: [
         'https://github.com/Parth2632',
         'https://www.linkedin.com/in/parth-arora-4a9636325',
