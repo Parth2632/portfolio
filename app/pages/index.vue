@@ -15,7 +15,7 @@ useSeoMeta({
   description: 'Portfolio of Parth Arora - AI Engineer building LLM and RAG applications, backend systems and adaptive learning tools.',
   ogTitle: 'Parth Arora - AI Engineer',
   ogDescription: 'Portfolio of Parth Arora - AI Engineer building LLM and RAG applications, backend systems and adaptive learning tools.',
-  ogUrl: 'https://partharora.dev',
+  ogUrl: 'https://portfolio-2xsl.vercel.app',
   twitterTitle: 'Parth Arora - AI Engineer',
   twitterDescription: 'Portfolio of Parth Arora - AI Engineer building LLM and RAG applications, backend systems and adaptive learning tools.',
   author: 'Parth Arora',

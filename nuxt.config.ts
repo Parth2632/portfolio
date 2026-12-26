@@ -78,7 +78,7 @@ export default defineNuxtConfig({
     }
   },
   site: {
-    url: 'https://partharora.dev',
+    url: 'https://portfolio-2xsl.vercel.app',
     description: 'AI Engineer building LLM and RAG applications, backend systems and adaptive learning tools.',
     title: 'Parth Arora - AI Engineer',
     name: 'Parth Arora - AI Engineer',
@@ -88,7 +88,7 @@ export default defineNuxtConfig({
       type: 'Person',
       name: 'Parth Arora',
       description: 'AI Engineer building LLM and RAG applications, backend systems and adaptive learning tools.',
-      url: 'https://partharora.dev',
+      url: 'https://portfolio-2xsl.vercel.app',
       jobTitle: 'AI Engineer',
       sameAs: [
         'https://github.com/Parth2632',
