@@ -28,6 +28,6 @@ image: /images/projects/frictionlabs.png
 
 - Built a LangGraph agent that drives a real browser through Playwright, choosing only from a fixed, validated set of actions.
 - Used rule-based detectors on what actually happened at each step, because small models rarely admit they are confused. Findings that rest on the model's judgement are labelled.
-- Measured it against demo sites with planted bugs: a 7B local model found 8 of 18, and 80% of its findings matched a real planted bug.
+- Measured it against demo sites with planted bugs: a 7B local model plus rule-based checks found 13 of 18 (middle of three runs), with no false alarms on a clean site. On two other demo sites it found 3 of 8.
 - Used PostgreSQL as the job queue with `FOR UPDATE SKIP LOCKED`, and streamed each step live to a React dashboard.
-- Runs on Groq or a local Ollama model, with 114 backend tests run in GitHub Actions on every push.
+- Runs on Groq or a local Ollama model, with 260+ backend tests run in GitHub Actions on every push.
