@@ -29,7 +29,7 @@
         v-motion="withDelay(slideUp, 0.15)"
         class="max-w-[680px] mt-8 text-lg text-white/70 md:text-xl [text-wrap:pretty]"
       >
-        Some of my most interesting projects, showcasing my skills and experience in web development.
+        AI and backend projects I've built and tested.
       </p>
     </header>
 
